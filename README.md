@@ -1,3 +1,5 @@
+
+
 ## hor2vec
 
 [![Coverage Status](https://coveralls.io/repos/github/M157q/hor2vec/badge.svg?branch=master)](https://coveralls.io/github/M157q/hor2vec?branch=master)
@@ -16,7 +18,7 @@ Change your horizontal pure text to vertical with some options.
 
 ## Installation
 
-- `hor2vec` doesn't use any third party Python package.
+- `hor2vec` doesn't use any third party Python package at runtime.
 - You can just `git clone` from GitHub, `cd` into cloned `hor2vec` dir, and use `python3 hor2vec ...`.
 - You can also install from PyPI with `pip install hor2vec`, after that, you can just use `hor2vec ...`.
 
